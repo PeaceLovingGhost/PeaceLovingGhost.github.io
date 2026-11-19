@@ -4,8 +4,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>ABHIRAM KRISHNA</title>
-  <meta name="description" content="A P Abhiram Krishna - Portfolio.">
+  <title>A P Abhiram Krishna — Portfolio</title>
+  <meta name="description" content="A P Abhiram Krishna — Portfolio.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=orbitron&family=Iceberg&display=swap" rel="stylesheet">
@@ -585,7 +585,8 @@
       margin-bottom: 10px;
     }
 
-    .scard h3::before {
+    .scard h3::before,
+    .note ul ::before  {
       content: '▸ ';
       color: var(--green)
     }
@@ -688,7 +689,8 @@
       margin-bottom: 8px
     }
 
-    .note p {
+    .note p,
+    .note ul{
       color: var(--dim);
       font-size: .85rem
     }
@@ -802,7 +804,7 @@
       <a href="#skills">skills</a>
       <a href="#education">education</a>
     </div>
-    <a href="resume-view.html" target="_blank" rel="noopener" class="btn">Résumé ↗</a>
+    <a href="resume.pdf" target="_blank" rel="noopener" class="btn">Résumé ↗</a>
   </div>
 
   <header class="hero" id="hero">
@@ -859,8 +861,10 @@
 
   <section id="projects">
     <br>
+    
     <div class="wrap">
       <div class="cmd-label"><b>$</b> ls ~/research --recent</div>
+
       <div class="pcard">
         <div class="pcard-head"><span class="dot"></span> class-diagram-differencing.md</div>
         <div class="pcard-body">
@@ -1000,10 +1004,14 @@
       <div class="cmd-label"><b>$</b> ls ~/achievements</div>
       <div class="board">
         <div class="note">
-          <h4>Certificate of Presentation</h4>
-          <p>6th IEEE India Council International Subsections Conference, held at NIT Rourkela, organized by IEEE
-            Rourkela Subsection &amp; IEEE India Council.</p>
+          <h4>Certificates of Presentation</h4>
+          <p>
+            <ul style="list-style-type: none;">
+              <li>6th IEEE India Council International Subsections Conference.</li>
+              <li>5th IEEE TEMSMET International Conference on Technology, Engineering, Management for Societal Impact.</li>
+            </ul></p>
         </div>
+        
         <div class="note">
           <h4>Campus Gold</h4>
           <p>Awarded for the BCA Data Science degree at Amrita Vishwa Vidyapeetham, Amritapuri.</p>
@@ -1061,7 +1069,7 @@
 
   <footer>
     <div class="wrap footer-inner">
-      <span>© A P ABHIRAM KRISHNA · SEP 2026</span>
+      <span>© A P ABHIRAM KRISHNA · NOV 2026</span>
       <a href="#top" class="back-top" aria-label="Back to top">
         <span class="arrow">↑</span></a>
     </div>
