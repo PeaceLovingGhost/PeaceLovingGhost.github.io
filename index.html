@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>A P Abhiram Krishna — Portfolio</title>
-  <meta name="description" content="A P Abhiram Krishna — Portfolio.">
+  <meta name="description" content="A P Abhiram Krishna Portfolio.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Orbitron&family=Iceberg&display=swap" rel="stylesheet">
@@ -818,8 +818,19 @@
       .navlinks {
         order: 2;
         flex-basis: 100%;
-        gap: 6px 14px;
-        font-size: .78rem;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        gap: 8px;
+        font-size: .64rem;
+        white-space: nowrap;
+      }
+
+      .navlinks a::before {
+        margin-right: 1px;
+      }
+
+      html {
+        scroll-padding-top: calc(env(safe-area-inset-top, 0px) + 56px);
       }
 
       section {
@@ -911,6 +922,12 @@
       }
     }
 
+    @media (max-width: 380px) {
+      .navlinks {
+        gap: 6px;
+        font-size: .58rem;
+      }
+    }
   </style>
 
   <script>
@@ -1212,6 +1229,20 @@
         <span class="arrow">↑</span></a>
     </div>
   </footer>
+  <script>
+    /* In-page links: smooth scroll without adding history entries */
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href^="#"]');
+      if (!a) return;
+      var id = a.getAttribute('href').slice(1);
+      var target = id ? document.getElementById(id) : null;
+      if (!target) return;
+      e.preventDefault();
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+      try { history.replaceState(null, '', '#' + id); } catch (err) { }
+    });
+  </script>
 </body>
 
 </html>
